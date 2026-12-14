@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="pt-PT">
+<html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>TalentScore AI | Plataforma Profissional</title>
+    <title>TalentScore AI — currículo, LinkedIn e entrevista com IA</title><meta name="description" content="Ferramenta gratuita para montar currículo otimizado, analisar aderência à vaga, melhorar o LinkedIn e se preparar para entrevistas, com guias de carreira em português.">
     <script src="https://cdn.tailwindcss.com"></script>
     <script src="https://unpkg.com/lucide@latest"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
@@ -37,7 +37,7 @@
     </div>
 
     <!-- LOGIN -->
-    <div id="login-screen" class="min-h-screen flex items-center justify-center px-4 relative z-50">
+    <div id="login-screen" style="display:none" aria-hidden="true" class="min-h-screen flex items-center justify-center px-4 relative z-50">
         <div class="glass-card w-full max-w-md p-8 sm:p-10 rounded-[2.5rem] text-center shadow-2xl animate-fade-up">
             <div class="inline-flex items-center justify-center p-4 bg-indigo-600 rounded-2xl mb-6"><i data-lucide="shield-check" class="w-8 h-8 text-white"></i></div>
             <h1 class="text-3xl font-black text-slate-900 mb-2">TalentScore AI</h1>
@@ -51,7 +51,7 @@
     </div>
 
     <!-- APP PRINCIPAL -->
-    <div id="app-content" class="is-hidden">
+    <div id="app-content">
         <div class="container mx-auto px-4 py-8 lg:py-12 max-w-6xl flex flex-col items-center min-h-screen">
             
             <header class="w-full flex flex-col lg:flex-row items-center justify-between gap-12 mb-10">
@@ -69,11 +69,11 @@
                     </div>
                 </div>
                 <div class="w-full lg:w-[45%] relative hidden lg:block">
-                    <img src="https://images.unsplash.com/photo-1573164713988-8665fc963095?auto=format&fit=crop&w=800&q=80" alt="Profissional" class="rounded-[2.5rem] shadow-2xl object-cover h-[350px] w-full border-4 border-white/60 animate-float" />
+                    <div class="rounded-[2rem] shadow-2xl border-4 border-white h-[400px] w-full bg-indigo-100 flex items-center justify-center text-center p-8" role="img" aria-label="Currículo claro, LinkedIn encontrável e entrevista preparada"><p class="text-3xl font-black text-indigo-900 leading-snug">Currículo claro.<br>LinkedIn encontrável.<br>Entrevista preparada.</p></div>
                 </div>
             </header>
 
-            <main class="w-full max-w-5xl w-full">
+            <nav aria-label="Navegação principal" class="w-full flex flex-wrap justify-center gap-x-5 gap-y-2 mb-8 text-sm font-bold text-slate-600"><a class="hover:text-indigo-700 underline" href="guias.html">Guias</a><a class="hover:text-indigo-700 underline" href="sobre.html">Sobre</a><a class="hover:text-indigo-700 underline" href="contato.html">Contato</a><a class="hover:text-indigo-700 underline" href="privacidade.html">Privacidade</a><a class="hover:text-indigo-700 underline" href="termos.html">Termos de Uso</a><a class="hover:text-indigo-700 underline" href="cookies.html">Cookies</a></nav><main class="w-full max-w-5xl w-full">
 
                 <!-- NOVO: CRIADOR DE CV (BUILDER) -->
                 <section id="section-builder" class="w-full">
@@ -273,8 +273,8 @@
                 </section>
             </main>
 
-            <footer class="w-full max-w-4xl mt-20 pb-10 text-center text-slate-400 text-sm font-medium">
-                <p>&copy; 2026 TalentScore AI. Todos os direitos reservados. Processamento seguro.</p>
+            <section class="w-full max-w-4xl mx-auto px-2 py-12 text-slate-600 leading-relaxed" aria-labelledby="titulo-conteudo"><h2 id="titulo-conteudo" class="text-3xl font-black text-slate-900 mb-4">Currículo, LinkedIn e entrevista: o que o TalentScore AI faz por você</h2><p class="mb-4">O TalentScore AI é uma ferramenta gratuita em português para quem está buscando emprego ou querendo mudar de área. Você monta um currículo organizado do zero, analisa a aderência do seu currículo a uma vaga específica, recebe orientações para melhorar o LinkedIn e se prepara para a entrevista com perguntas prováveis.</p><h3 class="text-xl font-bold text-slate-900 mt-8 mb-3">Como usar, em passos</h3><ol class="list-decimal pl-6 space-y-2"><li>Monte o currículo no construtor ou envie o PDF que você já tem.</li><li>Cole a descrição da vaga para ver a nota de aderência e o que ajustar.</li><li>Revise resumo, palavras-chave e experiências com as sugestões.</li><li>Atualize o LinkedIn e treine respostas para a entrevista.</li></ol><h3 class="text-xl font-bold text-slate-900 mt-8 mb-3">Para quem serve</h3><p class="mb-4">Para primeiro emprego, recolocação, mudança de área e quem manda currículo sem receber retorno. Benefício principal: enxergar, antes de enviar, se seu material conversa com a vaga.</p><h3 class="text-xl font-bold text-slate-900 mt-8 mb-3">Limites honestos</h3><p class="mb-4">A nota é uma estimativa orientativa gerada com apoio de inteligência artificial; não garante entrevista nem emprego e não substitui a decisão do recrutador. Confira sempre as sugestões e mantenha apenas informações verdadeiras.</p><h3 class="text-xl font-bold text-slate-900 mt-8 mb-3">Guias gratuitos de carreira</h3><ul class="list-disc pl-6 space-y-2"><li><a class="text-indigo-700 underline font-semibold" href="guia-adaptar-curriculo-vaga.html">Como adaptar o currículo para cada vaga</a></li><li><a class="text-indigo-700 underline font-semibold" href="guia-palavras-chave-ats.html">Palavras-chave e sistemas de triagem (ATS)</a></li><li><a class="text-indigo-700 underline font-semibold" href="guia-resumo-profissional.html">Resumo profissional que convence</a></li><li><a class="text-indigo-700 underline font-semibold" href="guia-erros-curriculo.html">Erros comuns no currículo</a></li><li><a class="text-indigo-700 underline font-semibold" href="guia-primeiro-emprego.html">Currículo para o primeiro emprego</a></li><li><a class="text-indigo-700 underline font-semibold" href="guia-linkedin.html">LinkedIn que recrutador entende</a></li><li><a class="text-indigo-700 underline font-semibold" href="guia-entrevista.html">Preparação para entrevista</a></li></ul><h3 class="text-xl font-bold text-slate-900 mt-8 mb-3">Perguntas frequentes</h3><p class="mb-2"><strong class="text-slate-900">Preciso pagar ou criar conta?</strong> Não. A ferramenta é gratuita e não pede cadastro.</p><p class="mb-2"><strong class="text-slate-900">Meu currículo fica guardado?</strong> No construtor, os dados ficam no seu navegador. Na análise, o texto do currículo e a vaga são enviados para processamento, como explica a <a class="text-indigo-700 underline font-semibold" href="privacidade.html">Política de Privacidade</a>.</p><p class="mb-2"><strong class="text-slate-900">A nota garante que serei chamado?</strong> Não. Ela ajuda a ajustar o material; a decisão é sempre da empresa.</p></section><footer class="w-full max-w-4xl mt-20 pb-10 text-center text-slate-400 text-sm font-medium">
+                <nav aria-label="Links do rodapé" class="flex flex-wrap justify-center gap-x-4 gap-y-2 mb-3"><a class="hover:text-indigo-700 underline" href="guias.html">Guias</a><a class="hover:text-indigo-700 underline" href="sobre.html">Sobre</a><a class="hover:text-indigo-700 underline" href="contato.html">Contato</a><a class="hover:text-indigo-700 underline" href="privacidade.html">Política de Privacidade</a><a class="hover:text-indigo-700 underline" href="termos.html">Termos de Uso</a><a class="hover:text-indigo-700 underline" href="cookies.html">Aviso de Cookies</a></nav><p>&copy; 2026 TalentScore AI — Edicarlos. Todos os direitos reservados.</p><p>WhatsApp <a class="hover:text-indigo-700 underline" href="https://wa.me/5571992756180">(71) 99275-6180</a> · <a class="hover:text-indigo-700 underline" href="mailto:edicarloscsj@gmail.com">edicarloscsj@gmail.com</a></p>
             </footer>
         </div>
     </div>
@@ -324,7 +324,7 @@
 
         document.addEventListener('DOMContentLoaded', () => {
             if (window.pdfjsLib) window.pdfjsLib.GlobalWorkerOptions.workerSrc = 'https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js';
-            buildNavMenu();
+            buildNavMenu(); setMode('builder');
         });
 
         function setMode(mode) {
